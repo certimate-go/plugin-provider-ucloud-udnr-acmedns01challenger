@@ -1,0 +1,7 @@
+{
+  "plugin.ucloud-udnr.name": "UCloud - UDNR (Domain Name Registrar)",
+  "plugin.ucloud-udnr.description": "ACME DNS-01 via UCloud - UDNR (Domain Name Registrar).",
+  "plugin.ucloud-udnr.config.endpoint.label": "UCloud API endpoint (Optional)",
+  "plugin.ucloud-udnr.config.endpoint.tooltip": "<ul style=\"list-style: disc;\"><li><strong>api.ucloud-global.com</strong> for UCloud Global</li><li><strong>api.ucloud.cn</strong> for UCloud in China (<em>Default</em>)</li></ul>",
+  "plugin.ucloud-udnr.config.endpoint.placeholder": "Please enter UCloud UDNR API endpoint (e.g. api.ucloud-global.com)"
+}

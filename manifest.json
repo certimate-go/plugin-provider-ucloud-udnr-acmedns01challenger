@@ -1,0 +1,18 @@
+{
+  "access_provider_type": "ucloud",
+  "binary": "ucloud-udnr.exe",
+  "capability": "dns",
+  "description": "ACME DNS-01 via UCloud - UDNR (Domain Name Registrar).",
+  "display_name_key": "plugin.ucloud-udnr.name",
+  "icon": "icon.svg",
+  "min_core_version": "",
+  "protocol_version": 4,
+  "provider_type": "ucloud-udnr",
+  "provider_aliases": [
+    "ucloud"
+  ],
+  "usages": [
+    "dns"
+  ],
+  "version": "0.1.0"
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ucloud-udnr",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "endpoint",
+        "valueType": "text",
+        "labelKey": "plugin.ucloud-udnr.config.endpoint.label",
+        "tooltipKey": "plugin.ucloud-udnr.config.endpoint.tooltip",
+        "tooltipHtml": true,
+        "placeholderKey": "plugin.ucloud-udnr.config.endpoint.placeholder"
+      }
+    ]
+  }
+}
