@@ -3,5 +3,15 @@
   "plugin.ucloud-udnr.description": "ACME DNS-01 via UCloud - UDNR (Domain Name Registrar).",
   "plugin.ucloud-udnr.config.endpoint.label": "UCloud API endpoint (Optional)",
   "plugin.ucloud-udnr.config.endpoint.tooltip": "<ul style=\"list-style: disc;\"><li><strong>api.ucloud-global.com</strong> for UCloud Global</li><li><strong>api.ucloud.cn</strong> for UCloud in China (<em>Default</em>)</li></ul>",
-  "plugin.ucloud-udnr.config.endpoint.placeholder": "Please enter UCloud UDNR API endpoint (e.g. api.ucloud-global.com)"
+  "plugin.ucloud-udnr.config.endpoint.placeholder": "Please enter UCloud UDNR API endpoint (e.g. api.ucloud-global.com)",
+  "plugin.ucloud-udnr.access.name": "UCloud",
+  "plugin.ucloud-udnr.access.publicKey.label": "UCloud API public key",
+  "plugin.ucloud-udnr.access.publicKey.placeholder": "Please enter UCloud API public key (AccessKeyID)",
+  "plugin.ucloud-udnr.access.publicKey.tooltip": "For more information, see <a href=\"https://console.ucloud-global.com/uaccount/api_manage\" target=\"_blank\">https://console.ucloud-global.com/uaccount/api_manage</a>",
+  "plugin.ucloud-udnr.access.privateKey.label": "UCloud API private key",
+  "plugin.ucloud-udnr.access.privateKey.placeholder": "Please enter UCloud API private key (AccessKeySecret)",
+  "plugin.ucloud-udnr.access.privateKey.tooltip": "For more information, see <a href=\"https://console.ucloud-global.com/uaccount/api_manage\" target=\"_blank\">https://console.ucloud-global.com/uaccount/api_manage</a>",
+  "plugin.ucloud-udnr.access.projectId.label": "UCloud project ID (Optional)",
+  "plugin.ucloud-udnr.access.projectId.placeholder": "Please enter UCloud project ID",
+  "plugin.ucloud-udnr.access.projectId.tooltip": "For more information, see <a href=\"https://console.ucloud-global.com/uaccount/iam/project_manage\" target=\"_blank\">https://console.ucloud-global.com/uaccount/iam/project_manage</a>"
 }

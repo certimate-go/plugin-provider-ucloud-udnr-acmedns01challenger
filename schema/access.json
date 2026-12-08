@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ucloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "publicKey",
+        "valueType": "secret",
+        "labelKey": "plugin.ucloud-udnr.access.publicKey.label",
+        "placeholderKey": "plugin.ucloud-udnr.access.publicKey.placeholder",
+        "tooltipKey": "plugin.ucloud-udnr.access.publicKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "privateKey",
+        "valueType": "text",
+        "labelKey": "plugin.ucloud-udnr.access.privateKey.label",
+        "placeholderKey": "plugin.ucloud-udnr.access.privateKey.placeholder",
+        "tooltipKey": "plugin.ucloud-udnr.access.privateKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "projectId",
+        "valueType": "text",
+        "labelKey": "plugin.ucloud-udnr.access.projectId.label",
+        "placeholderKey": "plugin.ucloud-udnr.access.projectId.placeholder",
+        "tooltipKey": "plugin.ucloud-udnr.access.projectId.tooltip",
+        "tooltipHtml": true,
+        "allowClear": true,
+        "autoComplete": "new-password"
+      }
+    ]
+  }
+}
