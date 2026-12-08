@@ -3,5 +3,15 @@
   "plugin.ucloud-udnr.description": "通过 优刻得 - 域名服务 UDNR 完成 ACME DNS-01 验证。",
   "plugin.ucloud-udnr.config.endpoint.label": "优刻得接口端点（可选）",
   "plugin.ucloud-udnr.config.endpoint.tooltip": "这是什么？请参阅 <a href=\"https://docs.ucloud.cn/api/summary/gateway\" target=\"_blank\">https://docs.ucloud.cn/api/summary/gateway</a><br>国际站用户请填写 <em>api.ucloud-global.com</em>。",
-  "plugin.ucloud-udnr.config.endpoint.placeholder": "请输入优刻得 UDNR 接口端点（例如：api.ucloud.cn）"
+  "plugin.ucloud-udnr.config.endpoint.placeholder": "请输入优刻得 UDNR 接口端点（例如：api.ucloud.cn）",
+  "plugin.ucloud-udnr.access.name": "优刻得",
+  "plugin.ucloud-udnr.access.publicKey.label": "优刻得 API 公钥",
+  "plugin.ucloud-udnr.access.publicKey.placeholder": "请输入优刻得 API 公钥（AccessKeyID）",
+  "plugin.ucloud-udnr.access.publicKey.tooltip": "这是什么？请参阅 <a href=\"https://console.ucloud.cn/uaccount/api_manage\" target=\"_blank\">https://console.ucloud.cn/uaccount/api_manage</a>",
+  "plugin.ucloud-udnr.access.privateKey.label": "优刻得 API 私钥",
+  "plugin.ucloud-udnr.access.privateKey.placeholder": "请输入优刻得 API 私钥（AccessKeySecret）",
+  "plugin.ucloud-udnr.access.privateKey.tooltip": "这是什么？请参阅 <a href=\"https://console.ucloud.cn/uaccount/api_manage\" target=\"_blank\">https://console.ucloud.cn/uaccount/api_manage</a>",
+  "plugin.ucloud-udnr.access.projectId.label": "优刻得项目 ID（可选）",
+  "plugin.ucloud-udnr.access.projectId.placeholder": "请输入优刻得项目 ID",
+  "plugin.ucloud-udnr.access.projectId.tooltip": "这是什么？请参阅 <a href=\"https://console.ucloud.cn/uaccount/iam/project_manage\" target=\"_blank\">https://console.ucloud.cn/uaccount/iam/project_manage</a>"
 }
